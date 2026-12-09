@@ -1,0 +1,8 @@
+{
+  "_설명": "rawBase 의 <nooit124>/<저장소> 를 내 것으로 바꾸기. once = 유저가 바꿀 수 있는 설정(처음 한 번만 받음). managed = 목록에 없는 파일을 지울 폴더",
+  "rawBase": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/",
+  "minecraft": "1.21.1",
+  "fabricLoader": "",
+  "managed": ["mods"],
+  "once": ["options.txt", "servers.dat"]
+}

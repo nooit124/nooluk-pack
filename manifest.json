@@ -1,0 +1,213 @@
+{
+  "minecraft": "1.21.1",
+  "managed": [
+    "mods"
+  ],
+  "updated": "2026-12-09T17:39:55.004Z",
+  "files": [
+    {
+      "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/bookshelf-fabric-1.21.1-21.1.81.jar",
+      "sha1": "c6cfd92af694102ee52ff1069f05804c75c0da7b",
+      "size": 330355
+    },
+    {
+      "path": "mods/breakthrough-1.2.5.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/breakthrough-1.2.5.jar",
+      "sha1": "f9b047c5ea9ed91a02b64ce09ddfb41fff56c330",
+      "size": 1362679
+    },
+    {
+      "path": "mods/coinmod-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/coinmod-1.0.2.jar",
+      "sha1": "5c90446e2de8e34772065a2114c12f4338ed4bb9",
+      "size": 23842
+    },
+    {
+      "path": "mods/collection-1.1.1.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/collection-1.1.1.jar",
+      "sha1": "1d8d0a735ee8c003ea16fa238a2c338d779de0af",
+      "size": 1621008
+    },
+    {
+      "path": "mods/cookgame-1.1.7.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/cookgame-1.1.7.jar",
+      "sha1": "bacccc79dc1955581e3f859ca8284f91ee8188b8",
+      "size": 5270405
+    },
+    {
+      "path": "mods/coolrain-1.4.0-1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/coolrain-1.4.0-1.21.1.jar",
+      "sha1": "32271790c96dfcb71134f6a40e8a5bf8179375f3",
+      "size": 4134713
+    },
+    {
+      "path": "mods/cubemod-1.1.9.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/cubemod-1.1.9.jar",
+      "sha1": "f86784aabdca6392a1a1f4e861d8912fd1f58acf",
+      "size": 1210938
+    },
+    {
+      "path": "mods/diegesis-fabric-1.21.1-1.0.0-beta.22.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/diegesis-fabric-1.21.1-1.0.0-beta.22.jar",
+      "sha1": "91e1630a53b292eeb2fce0d9b1ce1c3e664211e1",
+      "size": 1315321
+    },
+    {
+      "path": "mods/dmgskin-1.4.3.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/dmgskin-1.4.3.jar",
+      "sha1": "8080614142eea88e622eef9d24287535aef4bf05",
+      "size": 11776185
+    },
+    {
+      "path": "mods/fabric-api-0.116.19+1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/fabric-api-0.116.19%2B1.21.1.jar",
+      "sha1": "4f99f687dd94ef664b6c43f7ad038f1cf861e8cf",
+      "size": 2453994
+    },
+    {
+      "path": "mods/FarmersDelight-1.21.1-3.3.6+refabricated.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/FarmersDelight-1.21.1-3.3.6%2Brefabricated.jar",
+      "sha1": "6d75a472d56c7cf0e9abc7e654861076e8eff389",
+      "size": 3243316
+    },
+    {
+      "path": "mods/fishtrap-1.2.7.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/fishtrap-1.2.7.jar",
+      "sha1": "7c140867daee921f45d5585818e812d54361edc3",
+      "size": 2192646
+    },
+    {
+      "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "sha1": "18bf1f21cd2db6dcd4e42db85eae54e2a49a48ee",
+      "size": 633065
+    },
+    {
+      "path": "mods/guiskin-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/guiskin-1.0.1.jar",
+      "sha1": "d994130b0150a81e090a9cd292b86c84bd796eef",
+      "size": 9895574
+    },
+    {
+      "path": "mods/handson_vanilla-fabric-1.21.1-1.2.8.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/handson_vanilla-fabric-1.21.1-1.2.8.jar",
+      "sha1": "2c622389539bbdceeb7f44203b56ee10ddfb633e",
+      "size": 669029
+    },
+    {
+      "path": "mods/invexpand-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/invexpand-1.0.2.jar",
+      "sha1": "ca8fe1219e268f308147f7d4912800edd126b5a6",
+      "size": 38536
+    },
+    {
+      "path": "mods/iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "sha1": "6776c0340845887477bfa463acc736ce7fcb6de5",
+      "size": 2791343
+    },
+    {
+      "path": "mods/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "sha1": "c521e23a8be17a941f4f95a76feba9df5e3de5d0",
+      "size": 786695
+    },
+    {
+      "path": "mods/koreanpatch-fabric-1.9.6+mc1.21.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/koreanpatch-fabric-1.9.6%2Bmc1.21.jar",
+      "sha1": "d99b69f4e70282b93ec281ed9b8e3926f38eb22e",
+      "size": 649989
+    },
+    {
+      "path": "mods/lottery-1.2.3.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/lottery-1.2.3.jar",
+      "sha1": "fc78393cefb65549c7ade9b49ca74defb9e2bc2a",
+      "size": 1398856
+    },
+    {
+      "path": "mods/melody_fabric_1.0.10_MC_1.21.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/melody_fabric_1.0.10_MC_1.21.jar",
+      "sha1": "5624eea73f251c70a9489192d326f9b4aab3b13c",
+      "size": 188035
+    },
+    {
+      "path": "mods/mezz_config-1.21.1-fabric-0.7.1.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/mezz_config-1.21.1-fabric-0.7.1.jar",
+      "sha1": "7a3b3633f06eba82842fa0adb42c7cf5af7b3c81",
+      "size": 395153
+    },
+    {
+      "path": "mods/mounts-1.5.0.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/mounts-1.5.0.jar",
+      "sha1": "5ec4ece0df83d2f025309512aa6c52fd6f5c112e",
+      "size": 4666357
+    },
+    {
+      "path": "mods/mru-1.0.19+LTS+1.21.1+fabric.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/mru-1.0.19%2BLTS%2B1.21.1%2Bfabric.jar",
+      "sha1": "c29a7039ed574bb77f36b13bc8305537038851d8",
+      "size": 244663
+    },
+    {
+      "path": "mods/npcshop-1.1.1.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/npcshop-1.1.1.jar",
+      "sha1": "203ce1aad0893d03e5cc0e3a267c61caf04b35d2",
+      "size": 1738071
+    },
+    {
+      "path": "mods/prickle-fabric-1.21.1-21.1.11.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/prickle-fabric-1.21.1-21.1.11.jar",
+      "sha1": "6d6032880be3b6469c5615fd2ea160bf5eb93ac2",
+      "size": 87229
+    },
+    {
+      "path": "mods/rankboard-1.1.1.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/rankboard-1.1.1.jar",
+      "sha1": "0ee544f14767944347faa189f31fd3196653f32a",
+      "size": 48605
+    },
+    {
+      "path": "mods/serveritems-1.3.3.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/serveritems-1.3.3.jar",
+      "sha1": "6676df15844c38c3cb464eac74e7098db7fd4ea5",
+      "size": 4804938
+    },
+    {
+      "path": "mods/sodium-fabric-0.8.13+mc1.21.1.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
+      "sha1": "003c114c85ca88ef3362e018deb6aca0c682d6a1",
+      "size": 1574609
+    },
+    {
+      "path": "mods/sounds-2.4.22+lts+1.21.1-fabric.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/sounds-2.4.22%2Blts%2B1.21.1-fabric.jar",
+      "sha1": "d6cd1066115fc7e674d8f6a6250cbc5cfabba746",
+      "size": 8137802
+    },
+    {
+      "path": "mods/stockmod-1.1.0.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/stockmod-1.1.0.jar",
+      "sha1": "bda9bcb0e8b4cba0e75c044bc1d2cda3ae86b0d4",
+      "size": 1799537
+    },
+    {
+      "path": "mods/tutorial-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/tutorial-1.0.0.jar",
+      "sha1": "9d0c65c41984e26b8df96bc37033568b7128190d",
+      "size": 70438
+    },
+    {
+      "path": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/voicechat-fabric-1.21.1-2.6.22.jar",
+      "sha1": "2b3f229ed746955b756807a92e09e9a32d636776",
+      "size": 5369475
+    },
+    {
+      "path": "mods/yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
+      "sha1": "e075503382f70715ab9fc6f66d603397a86eb3e0",
+      "size": 1131265
+    }
+  ]
+}
