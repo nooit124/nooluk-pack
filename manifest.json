@@ -3,7 +3,7 @@
   "managed": [
     "mods"
   ],
-  "updated": "2026-12-09T18:20:15.150Z",
+  "updated": "2026-12-09T18:21:05.713Z",
   "files": [
     {
       "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
@@ -214,12 +214,6 @@
       "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/shaderpacks/photon_v1.4.zip",
       "sha1": "96c7730f5891a42e39bbf1f0f5a98fa99628a7fe",
       "size": 3857333
-    },
-    {
-      "path": "shaderpacks/photon_v1.4.zip.txt",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/shaderpacks/photon_v1.4.zip.txt",
-      "sha1": "54701a3da8c6b1744f6849326bf41cf47e34600f",
-      "size": 53
     }
   ]
 }
