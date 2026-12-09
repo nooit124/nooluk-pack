@@ -4,5 +4,5 @@
   "minecraft": "1.21.1",
   "fabricLoader": "",
   "managed": ["mods"],
-  "once": ["options.txt", "servers.dat"]
+  "once": ["options.txt", "servers.dat","config/iris.properties"]
 }
