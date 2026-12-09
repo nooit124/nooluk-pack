@@ -3,13 +3,13 @@
   "managed": [
     "mods"
   ],
-  "updated": "2026-12-09T18:16:19.575Z",
+  "updated": "2026-12-09T18:18:31.811Z",
   "files": [
     {
       "path": "config/iris.properties",
       "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/config/iris.properties",
-      "sha1": "4cc44c15b91af1fedeeb6138fbd1f33cf8aaf5d8",
-      "size": 46,
+      "sha1": "35ccdda0780dc4cea348f346f861960f6397788d",
+      "size": 45,
       "once": true
     },
     {
