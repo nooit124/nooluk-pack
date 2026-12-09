@@ -3,15 +3,8 @@
   "managed": [
     "mods"
   ],
-  "updated": "2026-12-09T18:18:31.811Z",
+  "updated": "2026-12-09T18:20:15.150Z",
   "files": [
-    {
-      "path": "config/iris.properties",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/config/iris.properties",
-      "sha1": "35ccdda0780dc4cea348f346f861960f6397788d",
-      "size": 45,
-      "once": true
-    },
     {
       "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
       "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/bookshelf-fabric-1.21.1-21.1.81.jar",
