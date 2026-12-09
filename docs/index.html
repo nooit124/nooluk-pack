@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>누룩 빌리지</title>
+<meta name="description" content="누룩 빌리지 — 요리, 낚시, 도감, 탈것이 있는 마인크래프트 마을 서버">
+<meta property="og:title" content="누룩 빌리지">
+<meta property="og:description" content="요리, 낚시, 도감, 탈것이 있는 마인크래프트 마을 서버">
+<meta property="og:image" content="assets/bg.jpg">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="bg"></div>
+<div class="glass"></div>
+<div class="vignette"></div>
+<canvas id="fx"></canvas>
+<div class="scrim" id="scrim"></div>
+
+<header class="top" id="top">
+  <a class="logo" href="#"><img src="assets/logo.png" alt="누룩 빌리지"></a>
+  <nav>
+    <a href="#about">서버 소개</a>
+    <a href="#notice">공지</a>
+    <a href="#download">설치 방법</a>
+  </nav>
+  <a class="cta" href="#" data-dl>접속기 받기</a>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="copy">
+      <span class="eyebrow" id="ver">MINECRAFT</span>
+      <h1>빵 굽는 냄새가 나는<br>마을로 오세요</h1>
+      <p class="lead">요리하고, 낚시하고, 도감을 채우며 이웃과 함께 사는<br>마인크래프트 마을 서버, 누룩 빌리지예요.</p>
+    </div>
+
+    <div class="panel card-start">
+      <div class="status" id="status"><i></i><span>서버 상태 확인 중…</span></div>
+      <div class="addr"><span>서버 주소</span><b id="addr"></b><button class="copy-btn" id="copyAddr">복사</button></div>
+      <a class="btn-big" href="#" data-dl>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16"/></svg>
+        접속기 다운로드
+      </a>
+      <p class="small" id="dlInfo">Windows 10 / 11 · 설치하면 모드까지 자동으로 받아져요</p>
+    </div>
+  </section>
+
+  <section class="block" id="about">
+    <div class="sec-title"><h2>서버 소개</h2><span>누룩 빌리지에서 할 수 있는 것들</span></div>
+    <div class="features" id="features"></div>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section class="block" id="notice">
+    <div class="sec-title"><h2>소식</h2><span>접속기 공지와 똑같이 나와요</span></div>
+    <div class="panel notice-wrap">
+      <div class="tabs">
+        <button class="tab on" data-tab="all">전체</button>
+        <button class="tab" data-tab="공지">공지</button>
+        <button class="tab" data-tab="업데이트">업데이트</button>
+      </div>
+      <ul class="notices" id="noticeList"><li class="empty">불러오는 중…</li></ul>
+      <button class="more" id="more" hidden>더 보기</button>
+    </div>
+  </section>
+
+  <section class="block" id="download">
+    <div class="sec-title"><h2>설치 방법</h2><span>3분이면 끝나요</span></div>
+    <div class="dl">
+      <div class="panel">
+        <ol class="steps">
+          <li><div><b>접속기 다운로드</b><span>위의 <b style="display:inline">접속기 다운로드</b> 버튼을 눌러 설치 파일을 받아요.</span></div></li>
+          <li><div><b>설치하기</b><span>받은 파일을 실행해요. "Windows의 PC 보호" 창이 뜨면 <b style="display:inline">추가 정보 → 실행</b>을 눌러 주세요.</span></div></li>
+          <li><div><b>마이크로소프트 로그인</b><span>마인크래프트 자바 에디션을 산 계정으로 로그인해요.</span></div></li>
+          <li><div><b>게임 시작</b><span>모드·자바·패브릭이 자동으로 설치되고, 바로 서버에 들어가져요.</span></div></li>
+        </ol>
+      </div>
+      <div class="panel">
+        <h3>필요한 것</h3>
+        <ul class="req">
+          <li>운영체제<span>Windows 10 / 11 (64비트)</span></li>
+          <li>마인크래프트<span>자바 에디션 정품 계정</span></li>
+          <li>버전<span id="reqVer">1.21.1 Fabric</span></li>
+          <li>메모리<span>8GB 이상 권장</span></li>
+          <li>저장 공간<span>2GB 이상</span></li>
+        </ul>
+        <p class="small" style="text-align:left;margin-top:14px">쉐이더는 게임 안에서 ESC → 설정 → 쉐이더팩에서 켜고 끌 수 있어요. 렉이 걸리면 꺼 주세요.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="links" id="links"></div>
+  <div>© 누룩 빌리지 · Minecraft는 Mojang Studios의 상표이며, 이 서버는 Mojang과 관련이 없습니다.</div>
+</footer>
+
+<div class="modal" id="modal">
+  <div class="panel">
+    <button class="close" id="close" aria-label="닫기">✕</button>
+    <div class="meta" id="mMeta"></div>
+    <h3 id="mTitle"></h3>
+    <img class="img" id="mImg" alt="" hidden>
+    <div class="body" id="mBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="config.js"></script>
+<script src="common.js"></script>
+<script src="fx.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
