@@ -1,0 +1,2 @@
+#Thu Dec 10 01:36:44 KST 2026
+ENTITY_SHADOWS=false
