@@ -24,7 +24,9 @@
     .then(r => r.ok ? r.json() : null)
     .then(r => {
       if (!r) return;
-      const asset = (r.assets || []).find(a => a.name === S.installer);
+      // 이름이 달라도 .exe 가 있으면 그걸 받게 함
+      const asset = (r.assets || []).find(a => a.name === S.installer) || (r.assets || []).find(a => /\.exe$/i.test(a.name));
+      if (asset) document.querySelectorAll('[data-dl]').forEach(a => { a.href = asset.browser_download_url; });
       const mb = asset ? ' · ' + (asset.size / 1048576).toFixed(0) + 'MB' : '';
       $('dlInfo').textContent = `Windows 10 / 11 · 버전 ${r.tag_name}${mb}`;
     }).catch(() => {});
