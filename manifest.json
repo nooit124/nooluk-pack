@@ -3,7 +3,7 @@
   "managed": [
     "mods"
   ],
-  "updated": "2026-12-09T18:54:33.163Z",
+  "updated": "2026-12-10T16:52:55.259Z",
   "files": [
     {
       "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
@@ -84,10 +84,10 @@
       "size": 633065
     },
     {
-      "path": "mods/guiskin-1.0.1.jar",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/guiskin-1.0.1.jar",
-      "sha1": "d994130b0150a81e090a9cd292b86c84bd796eef",
-      "size": 9895574
+      "path": "mods/guiskin-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/guiskin-1.0.2.jar",
+      "sha1": "0e67a0975e355e206fedafbeb26e109669da2fca",
+      "size": 9897083
     },
     {
       "path": "mods/handson_vanilla-fabric-1.21.1-1.2.8.jar",
@@ -162,6 +162,12 @@
       "size": 87229
     },
     {
+      "path": "mods/questboard-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/questboard-1.0.0.jar",
+      "sha1": "0adf473d72b81bc129d2dad94f38c68531d06bc5",
+      "size": 1353895
+    },
+    {
       "path": "mods/rankboard-1.1.1.jar",
       "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/rankboard-1.1.1.jar",
       "sha1": "0ee544f14767944347faa189f31fd3196653f32a",
@@ -186,10 +192,10 @@
       "size": 8137802
     },
     {
-      "path": "mods/stockmod-1.1.0.jar",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/stockmod-1.1.0.jar",
-      "sha1": "bda9bcb0e8b4cba0e75c044bc1d2cda3ae86b0d4",
-      "size": 1799537
+      "path": "mods/stockmod-1.2.1.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/stockmod-1.2.1.jar",
+      "sha1": "34763061f7048cbc389372fa3c1c03dca0f822ca",
+      "size": 2347530
     },
     {
       "path": "mods/tutorial-1.0.0.jar",
