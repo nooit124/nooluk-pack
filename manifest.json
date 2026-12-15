@@ -3,7 +3,7 @@
   "managed": [
     "mods"
   ],
-  "updated": "2026-12-15T18:47:34.711Z",
+  "updated": "2026-12-15T19:05:16.963Z",
   "files": [
     {
       "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
@@ -162,10 +162,10 @@
       "size": 87229
     },
     {
-      "path": "mods/questboard-1.0.2.jar",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/questboard-1.0.2.jar",
-      "sha1": "e69a5abf0327230f19630dceb0f36dc32e6d465f",
-      "size": 1354567
+      "path": "mods/questboard-1.0.3.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/questboard-1.0.3.jar",
+      "sha1": "918ee039bec0b09126403254e75097d889dc357d",
+      "size": 1357610
     },
     {
       "path": "mods/rankboard-1.1.1.jar",
