@@ -3,7 +3,7 @@
   "managed": [
     "mods"
   ],
-  "updated": "2026-12-10T16:52:55.259Z",
+  "updated": "2026-12-15T14:39:01.798Z",
   "files": [
     {
       "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
@@ -30,10 +30,10 @@
       "size": 1621008
     },
     {
-      "path": "mods/cookgame-1.1.7.jar",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/cookgame-1.1.7.jar",
-      "sha1": "bacccc79dc1955581e3f859ca8284f91ee8188b8",
-      "size": 5270405
+      "path": "mods/cookgame-1.1.8.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/cookgame-1.1.8.jar",
+      "sha1": "f71991043299d3401693499fd114c4449ae8def6",
+      "size": 5271919
     },
     {
       "path": "mods/coolrain-1.4.0-1.21.1.jar",
@@ -72,10 +72,10 @@
       "size": 3243316
     },
     {
-      "path": "mods/fishtrap-1.2.7.jar",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/fishtrap-1.2.7.jar",
-      "sha1": "7c140867daee921f45d5585818e812d54361edc3",
-      "size": 2192646
+      "path": "mods/fishtrap-1.2.8.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/fishtrap-1.2.8.jar",
+      "sha1": "47e16222a5df7795c8a57713e2ce85ccd908a0d9",
+      "size": 2195851
     },
     {
       "path": "mods/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
@@ -150,10 +150,10 @@
       "size": 244663
     },
     {
-      "path": "mods/npcshop-1.1.1.jar",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/npcshop-1.1.1.jar",
-      "sha1": "203ce1aad0893d03e5cc0e3a267c61caf04b35d2",
-      "size": 1738071
+      "path": "mods/npcshop-1.1.3.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/npcshop-1.1.3.jar",
+      "sha1": "0df41ff84efd02f74e15ba37dc5f33cd5ea2373f",
+      "size": 1741101
     },
     {
       "path": "mods/prickle-fabric-1.21.1-21.1.11.jar",
@@ -162,10 +162,10 @@
       "size": 87229
     },
     {
-      "path": "mods/questboard-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/questboard-1.0.0.jar",
-      "sha1": "0adf473d72b81bc129d2dad94f38c68531d06bc5",
-      "size": 1353895
+      "path": "mods/questboard-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/questboard-1.0.2.jar",
+      "sha1": "e69a5abf0327230f19630dceb0f36dc32e6d465f",
+      "size": 1354567
     },
     {
       "path": "mods/rankboard-1.1.1.jar",
@@ -198,10 +198,16 @@
       "size": 2347530
     },
     {
-      "path": "mods/tutorial-1.0.0.jar",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/tutorial-1.0.0.jar",
-      "sha1": "9d0c65c41984e26b8df96bc37033568b7128190d",
-      "size": 70438
+      "path": "mods/talents-1.0.2.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/talents-1.0.2.jar",
+      "sha1": "8723080ca1db89e0fd6655095ee8c7a9a7bf6f34",
+      "size": 5340008
+    },
+    {
+      "path": "mods/tutorial-1.0.1.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/tutorial-1.0.1.jar",
+      "sha1": "54e215143ab87ad517c02cb567f9a591aa57240b",
+      "size": 70867
     },
     {
       "path": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
