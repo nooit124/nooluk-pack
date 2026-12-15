@@ -3,7 +3,7 @@
   "managed": [
     "mods"
   ],
-  "updated": "2026-12-15T14:39:01.798Z",
+  "updated": "2026-12-15T18:47:34.711Z",
   "files": [
     {
       "path": "mods/bookshelf-fabric-1.21.1-21.1.81.jar",
@@ -12,10 +12,10 @@
       "size": 330355
     },
     {
-      "path": "mods/breakthrough-1.2.5.jar",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/breakthrough-1.2.5.jar",
-      "sha1": "f9b047c5ea9ed91a02b64ce09ddfb41fff56c330",
-      "size": 1362679
+      "path": "mods/breakthrough-1.2.6.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/breakthrough-1.2.6.jar",
+      "sha1": "1850d2d0b7cab2b198b958d47cbcfe8d5faa0ce7",
+      "size": 1363559
     },
     {
       "path": "mods/coinmod-1.0.2.jar",
@@ -42,10 +42,10 @@
       "size": 4134713
     },
     {
-      "path": "mods/cubemod-1.1.9.jar",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/cubemod-1.1.9.jar",
-      "sha1": "f86784aabdca6392a1a1f4e861d8912fd1f58acf",
-      "size": 1210938
+      "path": "mods/cubemod-1.2.0.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/cubemod-1.2.0.jar",
+      "sha1": "fb01e97f6da16a777450b15e840ad37269bf11da",
+      "size": 1211784
     },
     {
       "path": "mods/diegesis-fabric-1.21.1-1.0.0-beta.22.jar",
@@ -198,16 +198,22 @@
       "size": 2347530
     },
     {
-      "path": "mods/talents-1.0.2.jar",
-      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/talents-1.0.2.jar",
-      "sha1": "8723080ca1db89e0fd6655095ee8c7a9a7bf6f34",
-      "size": 5340008
+      "path": "mods/talents-1.0.5.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/talents-1.0.5.jar",
+      "sha1": "d6fdfc30b2e080a772d79793033c87fe79713103",
+      "size": 5705776
     },
     {
       "path": "mods/tutorial-1.0.1.jar",
       "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/tutorial-1.0.1.jar",
       "sha1": "54e215143ab87ad517c02cb567f9a591aa57240b",
       "size": 70867
+    },
+    {
+      "path": "mods/villageguard-1.0.0.jar",
+      "url": "https://raw.githubusercontent.com/nooit124/nooluk-pack/main/pack/mods/villageguard-1.0.0.jar",
+      "sha1": "964cdd75b7be8242118f20448a2bd5472e117962",
+      "size": 21190
     },
     {
       "path": "mods/voicechat-fabric-1.21.1-2.6.22.jar",
