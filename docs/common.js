@@ -70,3 +70,16 @@
 
   window.Notices = { loadNotices, normalize, esc, richText, readFile, writeFile, b64encode, gh };
 })();
+
+
+// 배경: 저장소 launcher/bg.jpg (접속기 배경과 같은 그림) — 받아지면 바꿔 끼움, 아니면 assets/bg.jpg 그대로
+(function () {
+  try {
+    const S = window.SITE;
+    if (!S || !S.owner) return;
+    const url = `https://raw.githubusercontent.com/${S.owner}/${S.repo}/${S.branch || 'main'}/launcher/bg.jpg?t=${Math.floor(Date.now() / 300000)}`;
+    const img = new Image();
+    img.onload = () => document.querySelectorAll('.bg').forEach(el => { el.style.backgroundImage = `url("${url}")`; });
+    img.src = url;
+  } catch (e) {}
+})();
